@@ -1,0 +1,6 @@
+{
+  "name": "子午流注 · 十二时辰罗盘闹钟",
+  "description": "融合传统十二时辰经脉流注、五行五音与后天八卦的现代闹钟界面设计预览。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
